@@ -29,7 +29,7 @@
           img(src='@/assets/curso/temas/t3/img02.jpg', alt='Imagen decorativa')
     separador
     #t_3_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 3.1 Conceptos y características de #[em <em>cloud</em> computing]
+      h2 3.1 Conceptos y características de #[em cloud computing]
     .row.justify-content-center.align-items-stretch.mb-4.g-0
       .col-lg-8.col-12.order-lg-2.order-2
         .cajon.C01.p-4.h-100.w-100
@@ -39,7 +39,7 @@
               figure
                 img(src='@/assets/curso/temas/t3/img05.svg', alt='Imagen decorativa')
             .col-lg-10.col-12
-              p.mb-0(data-aos="fade-down") <em><em>cloud</em> computing</em> ha transformado la forma en que las organizaciones desarrollan, implementan y administran aplicaciones, ya que facilita la respuesta a cambios en la demanda y mejora la disponibilidad de los servicios digitales. Gracias a este modelo, las organizaciones pueden concentrarse en sus procesos de negocio mientras los proveedores de servicios en la nube gestionan gran parte de la infraestructura tecnológica.
+              p.mb-0(data-aos="fade-down") <em><em>Cloud</em> computing</em> ha transformado la forma en que las organizaciones desarrollan, implementan y administran aplicaciones, ya que facilita la respuesta a cambios en la demanda y mejora la disponibilidad de los servicios digitales. Gracias a este modelo, las organizaciones pueden concentrarse en sus procesos de negocio mientras los proveedores de servicios en la nube gestionan gran parte de la infraestructura tecnológica.
       .col-lg-4.col-8.col-md-6.order-lg-1.order-1.mb-lg-0.mb-4
         figure
           img(src='@/assets/curso/temas/t3/img04.jpg', alt='Imagen decorativa')
@@ -167,8 +167,12 @@
             .col-lg-6.order-2.order-lg-1.mb-4.mb-md-0
               h4 Infraestructura como Servicio (IaaS)
               ul.lista-ul.mb-0
-                li.mb-0 Proporciona recursos informáticos básicos, como servidores virtuales, almacenamiento y redes, a través de Internet. En este modelo, el proveedor administra la infraestructura física, mientras que el usuario es responsable de configurar los sistemas operativos, las aplicaciones y los datos según sus necesidades.
-                li.mb-0 Este modelo ofrece un alto nivel de flexibilidad y resulta adecuado para organizaciones que requieren mayor control sobre su infraestructura tecnológica.
+                li.mb-4
+                  i.lista-ul__vineta
+                  p.mb-0 Proporciona recursos informáticos básicos, como servidores virtuales, almacenamiento y redes, a través de Internet. En este modelo, el proveedor administra la infraestructura física, mientras que el usuario es responsable de configurar los sistemas operativos, las aplicaciones y los datos según sus necesidades.
+                li.mb-0
+                  i.lista-ul__vineta
+                  p.mb-0 Este modelo ofrece un alto nivel de flexibilidad y resulta adecuado para organizaciones que requieren mayor control sobre su infraestructura tecnológica.
             .col-lg-6.order-1.order-lg-2.mb-4.mb-md-4
               figure
                 img(src='@/assets/curso/temas/t3/img15.jpg', alt='Texto que describa la imagen')
@@ -176,8 +180,12 @@
             .col-lg-6.order-2.order-lg-1.mb-4.mb-md-0
               h4 Plataforma como Servicio (PaaS)
               ul.lista-ul.mb-0
-                li.mb-0 Proporciona un entorno de desarrollo y ejecución de aplicaciones que incluye infraestructura, sistemas operativos, herramientas de programación y servicios de soporte. De esta manera, los desarrolladores pueden crear, probar e implementar aplicaciones sin preocuparse por la administración de la infraestructura subyacente.
-                li.mb-0 Este modelo reduce la complejidad técnica y acelera el desarrollo de soluciones de <em>software</em>.
+                li.mb-4
+                  i.lista-ul__vineta
+                  p.mb-0 Proporciona un entorno de desarrollo y ejecución de aplicaciones que incluye infraestructura, sistemas operativos, herramientas de programación y servicios de soporte. De esta manera, los desarrolladores pueden crear, probar e implementar aplicaciones sin preocuparse por la administración de la infraestructura subyacente.
+                li.mb-0
+                  i.lista-ul__vineta
+                  p.mb-0 Este modelo reduce la complejidad técnica y acelera el desarrollo de soluciones de <em>software</em>.
             .col-lg-6.order-1.order-lg-2.mb-4.mb-md-4
               figure
                 img(src='@/assets/curso/temas/t3/img16.jpg', alt='Texto que describa la imagen')
@@ -185,8 +193,12 @@
             .col-lg-6.order-2.order-lg-1.mb-4.mb-md-0
               h4 <em>software</em> como Servicio (SaaS)
               ul.lista-ul.mb-0
-                li.mb-0 Permite utilizar aplicaciones disponibles a través de Internet sin necesidad de instalarlas o administrarlas localmente. El proveedor se encarga de la infraestructura, el mantenimiento, las actualizaciones y la seguridad, mientras que el usuario accede al servicio mediante un navegador <em>web</em> o una aplicación cliente.
-                li.mb-0 Este modelo facilita el acceso a herramientas de productividad, colaboración, gestión empresarial y otros servicios ampliamente utilizados por organizaciones y usuarios.
+                li.mb-4
+                  i.lista-ul__vineta
+                  p.mb-0 Permite utilizar aplicaciones disponibles a través de Internet sin necesidad de instalarlas o administrarlas localmente. El proveedor se encarga de la infraestructura, el mantenimiento, las actualizaciones y la seguridad, mientras que el usuario accede al servicio mediante un navegador <em>web</em> o una aplicación cliente.
+                li.mb-0
+                  i.lista-ul__vineta
+                  p.mb-0 Este modelo facilita el acceso a herramientas de productividad, colaboración, gestión empresarial y otros servicios ampliamente utilizados por organizaciones y usuarios.
             .col-lg-6.order-1.order-lg-2.mb-4.mb-md-4
               figure
                 img(src='@/assets/curso/temas/t3/img17.jpg', alt='Texto que describa la imagen')

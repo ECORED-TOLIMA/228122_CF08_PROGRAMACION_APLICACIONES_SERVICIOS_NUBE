@@ -185,32 +185,32 @@
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img16.svg", alt="Imagen decorativa").img100.m-auto
-                  p Servicios de autenticación y administración de usuarios.
+                  p Crear imágenes a partir de aplicaciones y sus dependencias.
                 .tarjeta.tarjeta--slyder.p-4.py-2
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img17.svg", alt="Imagen decorativa").img100.m-auto
-                  p Servicios de archivos e impresión compartida.
+                  p Almacenar imágenes en repositorios locales o remotos.
                 .tarjeta.tarjeta--slyder.p-4.py-2
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img18.svg", alt="Imagen decorativa").img100.m-auto
-                  p Servicios de directorio para la administración centralizada de recursos.
+                  p Identificar y versionar imágenes para facilitar su administración.
                 .tarjeta.tarjeta--slyder.p-4.py-2
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img19.svg", alt="Imagen decorativa").img100.m-auto
-                  p Servicios de nombres de dominio (DNS) y asignación dinámica de direcciones IP (DHCP).
+                  p Distribuir imágenes entre diferentes entornos de trabajo.
                 .tarjeta.tarjeta--slyder.p-4.py-2
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img20.svg", alt="Imagen decorativa").img100.m-auto
-                  p Servidores <em>web</em>, bases de datos y aplicaciones empresariales.
+                  p Actualizar imágenes para incorporar mejoras o corregir vulnerabilidades.
                 .tarjeta.tarjeta--slyder.p-4.py-2
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img21.svg", alt="Imagen decorativa").img100.m-auto
-                  p Plataformas de virtualización.
+                  p Eliminar imágenes obsoletas o que ya no sean necesarias.
     p.mb-0(data-aos="fade-down") Una gestión adecuada de las imágenes contribuye a mantener la consistencia de los entornos de ejecución, optimizar el uso del almacenamiento y facilitar la implementación de nuevas versiones de las aplicaciones. Estas prácticas favorecen la automatización de los procesos de despliegue y fortalecen la eficiencia en la administración de infraestructuras basadas en contenedores.
 </template>
 <script>
