@@ -126,7 +126,7 @@
     separador
     #t_1_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 1.3 Técnicas de análisis de requisitos
-    .row.justify-content-center.mb-0
+    .row.justify-content-center.mb-4
       .col.col-lg-4.col-8.col-md-6.order-lg-2.order-1.mb-lg-0.mb-3
         figure
           img(src='@/assets/curso/temas/t1/img08.jpg', alt='Imagen decorativa')
@@ -216,7 +216,7 @@
               .col-lg-6.col-4
                 figure(data-aos="fade-up")
                   img(src='@/assets/curso/temas/t1/img15.svg', alt='Imagen decorativa')(style="width: 100%")
-            h4.text-center Could Have
+            h4.text-center Won't Have
     p.mb-4(data-aos="fade-down") La siguiente tabla describe las categorías del método MoSCoW y su aplicación en proyectos de infraestructura tecnológica.
     .row.justify-content-center.mb-4(data-aos="flip-up")
       .col.col-12

@@ -99,7 +99,7 @@
     separador
     #t_4_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 4.2 Imágenes, volúmenes y enlaces
-    p.mb-4(data-aos="fade-down") Una gestión adecuada de las imágenes contribuye a mantener la consistencia de los entornos de ejecución, optimizar el uso del almacenamiento y facilitar la implementación de nuevas versiones de las aplicaciones. Estas prácticas favorecen la automatización de los procesos de despliegue y fortalecen la eficiencia en la administración de infraestructuras basadas en contenedores.
+    p.mb-4(data-aos="fade-down") Los contenedores utilizan diferentes elementos para almacenar, compartir y organizar la información necesaria para la ejecución de las aplicaciones. Entre los más importantes se encuentran las imágenes, los volúmenes y los enlaces, los cuales facilitan la portabilidad, la persistencia de los datos y la comunicación entre aplicaciones ejecutadas en contenedores.
     .row.justify-content-center.align-items-center.px-3.mb-4(data-aos="flip-up")
       .col-lg-8.col-12.mb-md-0.order-lg-2.order-2.mb-lg-0
         AcordionA.mb-0(tipo="a" clase-tarjeta="tarjeta tarjeta--C15" data-aos="zoom-in")

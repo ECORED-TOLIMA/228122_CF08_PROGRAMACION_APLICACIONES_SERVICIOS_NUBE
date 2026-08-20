@@ -304,7 +304,7 @@
           img(src='@/assets/curso/temas/t5/img18.svg', alt='Imagen decorativa')
       .col.col-lg-6.col-12.order-lg-2.order-2
         .tarjeta.tarjeta--blanca.p-4
-          p.text-bold.mb-4 Las actividades de la gestión operativa de la infraestructura son:
+          p.text-bold.mb-4 Las características del aprovisionamiento de servicios en la nube son:
           ul.lista-ul--color.mb-4(data-aos="fade-down")
             li
               i.fas.fa-cloud-arrow-down

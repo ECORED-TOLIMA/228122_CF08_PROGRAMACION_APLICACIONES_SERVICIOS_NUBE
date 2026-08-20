@@ -384,7 +384,7 @@
       .col-lg-4.col-8.col-md-6.order-lg-1.order-1.mb-lg-0.mb-4
         figure
           img(src='@/assets/curso/temas/t3/img27.jpg', alt='Imagen decorativa')
-    p.mb-4(data-aos="fade-down") Actualmente existen diferentes proveedores de servicios <em>cloud</em> que ofrecen soluciones con características similares, aunque cada uno incorpora herramientas y servicios especializados orientados a distintos tipos de organizaciones y proyectos. Entre las plataformas más utilizadas se encuentran Amazon <em>web</em> Services (AWS), Microsoft Azure, Google <em>cloud</em> Platform (GCP) y Oracle <em>cloud</em> Infrastructure (OCI).
+    p.mb-4(data-aos="fade-down") Actualmente existen diferentes proveedores de servicios <em>cloud</em> que ofrecen soluciones con características similares, aunque cada uno incorpora herramientas y servicios especializados orientados a distintos tipos de organizaciones y proyectos. Entre las plataformas más utilizadas se encuentran Amazon <em>Web</em> Services (AWS), Microsoft Azure, Google <em>Cloud</em> Platform (GCP) y Oracle <em>Cloud</em> Infrastructure (OCI).
     .row.justify-content-center.mb-4(data-aos="flip-up")
       .col.col-12
         .titulo-sexto.color-acento-contenido
@@ -397,8 +397,8 @@
                 th(data-aos="fade-down")(style= "width: 20%") Característica
                 th(data-aos="fade-down")(style= "width: 20%") AWS
                 th(data-aos="fade-down")(style= "width: 20%") Microsoft Azure
-                th(data-aos="fade-down")(style= "width: 20%") Google <em>cloud</em> Platform
-                th(data-aos="fade-down")(style= "width: 20%") Oracle <em>cloud</em> Infrastructure
+                th(data-aos="fade-down")(style= "width: 20%") Google <em>Cloud</em> Platform
+                th(data-aos="fade-down")(style= "width: 20%") Oracle <em>Cloud</em> Infrastructure
             tbody
               tr
                 td(data-aos="fade-down")(style="background-color: #EEF1F7") Enfoque principal

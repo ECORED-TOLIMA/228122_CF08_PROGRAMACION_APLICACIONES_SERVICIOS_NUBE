@@ -315,7 +315,7 @@ export default {
   referencias: [
     {
       referencia:
-        'Mell, P., & Grance, T. (2011). <em>The NIST definition of cloud computing</em>. National Institute of Standards and Technology. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf',
+        'Mell, P., & Grance, T. (2011). <em>The NIST definition of cloud computing</em>. National Institute of Standards and Technology.',
       link: 'https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf',
     },
     {
@@ -366,7 +366,7 @@ export default {
       autores: [
         {
           nombre: 'Francisco José Vásquez Suárez',
-          cargo: 'Desarrollador <em>full stack</em>',
+          cargo: 'Experto temático',
           centro: 'Centro de Comercio y Servicios - Regional Tolima',
         },
         {
